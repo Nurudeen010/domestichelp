@@ -18,11 +18,17 @@
       }
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    },
-    "plugins": [
-      "@react-native-firebase/app",
-      "@react-native-firebase/auth"
-    ]
+      "favicon": "./assets/favicon.png",
+      "config": {
+        "firebase": {
+          "apiKey": "AIzaSyDK6Nd8KTxSNNS3gNnwyUuMLYHG6q2_734",
+          "authDomain": "domestichelp-e24e6.firebaseapp.com",
+          "projectId": "domestichelp-e24e6",
+          "storageBucket": "domestichelp-e24e6.firebasestorage.app",
+          "messagingSenderId": "861868689005",
+          "appId": "1:861868689005:android:a54858ac31ab71e6aea164"
+        }
+      }
+    }
   }
 }
